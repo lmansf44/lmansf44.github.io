@@ -37,11 +37,10 @@
     margin: 0.5rem 0 1rem 0;
   }
 
-  /* The al-folio-cv templates use list markup (<ul>/<li>) for entries,
-     but this site doesn't load the Bootstrap CSS those classes assume
-     (list-group, list-group-item, etc. normally come with
-     `list-style: none` baked in). Without that, browsers fall back to
-     default bullet markers — the stray black dots. This resets them. */
+  /* ---- Lists -------------------------------------------------------
+     al-folio-cv uses <ul>/<li> markup that expects Bootstrap's
+     list-group reset. Without it you get stray bullets, so reset here
+     and re-add real bullets only for the highlight lists. */
   .cv ul,
   .cv li {
     list-style: none !important;
@@ -50,46 +49,89 @@
   }
 
   .cv .items {
-    padding-left: 2rem;
-    margin-top: 0.35rem;
+    padding-left: 1.5rem;
+    margin-top: 0.4rem;
   }
 
   .cv .items li {
     list-style: disc !important;
-    margin-left: 0.5rem;
+    margin: 0 0 0.25rem 0.5rem;
+    line-height: 1.5;
   }
 
+  .cv .items li::marker {
+    color: var(--global-theme-color, currentColor);
+  }
+
+  /* ---- Cards and section headings --------------------------------- */
   .cv .card {
     overflow: visible;
     overflow-x: hidden;
+    box-shadow: none;
+    border: 1px solid var(--global-divider-color, rgba(128, 128, 128, 0.25));
+    border-radius: 6px;
   }
 
+  .cv .card-title {
+    font-size: 1.3rem;
+    padding-bottom: 0.4rem;
+    margin-bottom: 0.25rem;
+    border-bottom: 2px solid var(--global-theme-color, currentColor);
+  }
+
+  /* ---- Entries ---------------------------------------------------- */
   .cv .list-group,
   .cv .list-group-item {
     overflow: visible;
     overflow-x: hidden;
+    background: transparent;
   }
 
   .cv .list-group-item {
-    border-color: rgba(0, 0, 0, 0.08);
-    border-top: 1px solid rgba(0, 0, 0, 0.08);
-    padding-top: 0.8rem;
-    padding-bottom: 0.8rem;
+    border: 0;
+    border-top: 1px solid var(--global-divider-color, rgba(128, 128, 128, 0.25));
+    padding: 0.9rem 0;
   }
 
   .cv .list-group-item:first-child {
     border-top: 0;
   }
 
-  .cv .date-column {
-    width: 100px;
-    min-width: 100px;
-    max-width: 100px;
-    padding-right: 0.6rem;
-    padding-left: 0;
-    flex: 0 0 100px;
+  .cv .list-group-item h6 {
+    line-height: 1.35;
+    margin-bottom: 0.15rem;
   }
 
+  .cv .list-group-item h6.title {
+    font-size: 1.02rem;
+  }
+
+  /* Organization / venue / advisor lines sit quieter than the title */
+  .cv .list-group-item h6:not(.title) {
+    color: var(--global-text-color-light, inherit);
+  }
+
+  .cv .list-group-item p {
+    margin-bottom: 0.2rem;
+  }
+
+  /* Publication author lists */
+  .cv .pub-authors {
+    font-size: 0.9rem;
+    line-height: 1.45;
+    margin-bottom: 0.2rem;
+  }
+
+  .cv .pub-authors .me {
+    font-weight: 600;
+  }
+
+  .cv .pub-summary {
+    font-size: 0.9rem;
+    color: var(--global-text-color-light, inherit);
+  }
+
+  /* ---- Date column ------------------------------------------------ */
   .cv .table-cv {
     width: 100%;
     margin: 0;
@@ -110,7 +152,7 @@
     width: 100%;
     max-width: 100%;
     min-width: 0;
-    padding: 0.2rem 0.3rem;
+    padding: 0.25rem 0.3rem;
     font-size: 0.72rem;
     line-height: 1.15;
     text-align: center;
@@ -130,6 +172,7 @@
     white-space: normal;
     word-break: break-word;
     font-size: 0.78rem;
+    color: var(--global-text-color-light, inherit);
   }
 
   .cv .table-cv .iconlocation {
@@ -138,6 +181,25 @@
     top: 0.02rem;
     line-height: 1;
     font-size: 0.78rem;
+  }
+
+  /* On phones the date column stacks above the entry: left-align it
+     and let the badge size to its text. */
+  @media (max-width: 575.98px) {
+    .cv .list-group-item .text-center {
+      text-align: left !important;
+    }
+
+    .cv .table-cv .badge {
+      display: inline-block;
+      width: auto;
+      padding: 0.25rem 0.6rem;
+    }
+
+    .cv .table-cv .location {
+      text-align: left;
+      padding-left: 1.1rem;
+    }
   }
 
   /* Mini table-of-contents sidebar (Tocbot) — suppress the always-on
@@ -150,6 +212,7 @@
     display: none;
   }
 </style>
+
 
 <div class="post">
   <header class="post-header">

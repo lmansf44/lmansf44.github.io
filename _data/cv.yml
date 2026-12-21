@@ -18,7 +18,9 @@ cv:
         studyType: PhD
         start_date: 2025-08
         end_date: "Present"
-
+        highlights:
+          - "Dual degree with the Ecology, Evolution, and Behavior (EEB) Program."
+          - "Cumulative GPA: 4.00/4.00"
 
       - institution: University of Washington
         location: Seattle, WA
@@ -28,18 +30,29 @@ cv:
         end_date: 2024-12
         highlights:
           - "Minors: Quantitative Science; Chemistry."
+          - "Cumulative GPA: 3.90/4.00"
 
     Experience:
       - company: Spatial and Community Ecology Lab, Michigan State University
-        position: Graduate Research Assistant
+        position: Ph.D. Student
         location: East Lansing, MI
         start_date: 2025-08
         end_date: "Present"
         summary: "Advisor: Dr. Phoebe Zarnetske"
         highlights:
-          - Investigating the effects of human disturbance on avian interaction networks across various temporal and spatial scales in North America.
-          - Contributed to a database of avian interspecies interactions for North and Central America.
+          - Investigating the effects of human disturbance on terrestrial interaction networks across various temporal and spatial scales in North America.
+          - Contributed to and maintained a database of interspecies interactions for the Americas.
           - Developed R scripts for formatting and processing interaction data at NEON sites.
+
+      - company: Institute for Cyber-Enabled Research, Michigan State University
+        position: Student Employee
+        location: East Lansing, MI
+        start_date: 2026-08
+        end_date: "Present"
+        summary: "Advisor: Dr. Julian Venegas"
+        highlights:
+          - Co-developed an agentic workflow using Large Language Models (LLMs) to systematically extract species interaction information from text.
+          - Wrote documentation for apps on MSU's High-Performance Computing Center (HPCC), including OpenWebUI.
 
       - company: Behavioral Ecophysics Lab, Burke Museum of Natural History and Culture
         position: Research Assistant
@@ -67,10 +80,24 @@ cv:
 
     Teaching:
       - company: Michigan State University
+        position: "Graduate Student TA, IBIO 355L: Ecology Lab (Fall Semester, 2026)"
+        location: East Lansing, MI
+        start_date: 2026-08
+        end_date: 2026-12
+        summary: "Supervisor: Dr. Louise Mead"
+
+      - company: Michigan State University
+        position: "Graduate Student TA, IBIO 455: Evolution (Summer Semester B, 2026)"
+        location: East Lansing, MI
+        start_date: 2026-06
+        end_date: 2026-08
+        summary: "Supervisor: Dr. Elizabeth Tinsley-Johnson"
+
+      - company: Michigan State University
         position: "Graduate Student TA, IBIO 355: Ecology (Summer Semester A, 2026)"
         location: East Lansing, MI
         start_date: 2026-05
-        end_date: "Present"
+        end_date: 2026-06
         summary: "Supervisor: Dr. Jaime Grace"
         highlights:
           - Assisted in a lecture course covering population ecology, community ecology, and global change biology.
@@ -89,7 +116,7 @@ cv:
           - Provided further student support through help hours and exam review sessions.
 
       - company: Michigan State University
-        position: "Graduate Student TA, ISB 208L: Applications in Biological Sciences Laboratory (Fall Semester, 2025)"
+        position: "Graduate Student TA and Instructor of Record, ISB 208L: Applications in Biological Sciences Laboratory (Fall Semester, 2025)"
         location: East Lansing, MI
         start_date: 2025-08
         end_date: 2025-12
@@ -117,13 +144,13 @@ cv:
         highlights:
           - Served as a judge for oral presentations at the 2026 Ecology, Evolution and Behavior Research Symposium held at MSU.
 
-      - company: University Undergraduate Research and Arts Forum (UURAF)
+      - company: University Undergraduate Research and Arts Forum (UURAF) and Mid-Michigan Symposium for Undergraduate Research Experiences (MidSURE)
         position: Poster Judge
         location: East Lansing, MI
         start_date: 2026-04
         end_date: 2026-04
         highlights:
-          - Served as a judge for biology poster presentations at the 2026 UURAF held at MSU.
+          - Served as a judge for biology poster presentations at the 2026 UURAF and MidSURE held at MSU.
 
       - company: Science Olympiad
         position: Test Writer and Proctor
@@ -132,14 +159,6 @@ cv:
         end_date: 2025-06
         highlights:
           - Created tests on subjects such as ecology, ornithology, and forestry for middle and high school Science Olympiad competitions, including state and national level competitions.
-
-      - company: STEM Pals UW
-        position: Volunteer
-        location: Seattle, WA
-        start_date: 2024-10
-        end_date: 2025-01
-        highlights:
-          - Volunteered and presented at an expo designed to engage students from underrepresented backgrounds and areas of the Puget Sound region in scientific research.
 
     Awards:
       - title: John R. Shaver Research Fellowship
@@ -154,6 +173,7 @@ cv:
         summary: "Award amount: $5,000"
         date: 2025
 
+    # `status` (optional) replaces the year in the date badge, e.g. "In revision" or "In prep".
     Publications:
       - title: "The AvianMetaNetwork: biotic interactions among birds of the continental United States and Canada"
         authors:
@@ -167,8 +187,31 @@ cv:
           - DePasquale, G.
           - Zonneveld, S.
         publisher: Scientific Data
-        releaseDate: 2026-01
-        summary: Submitted.
+        status: In revision
+
+      - title: "Morphology, ecology, and phylogeny of feeding in sandpipers and allies (Aves: Scolopacidae)"
+        authors:
+          - Edison, I.
+          - Mansfield, L.
+          - Gous, A.
+          - Smith, J.
+          - Srinivasan, P.
+          - Remmers, A.
+          - Epperly, K.
+          - Rico-Guevara, A.
+        status: In prep
+
+      - title: "Beyond Height: Spatial Distribution of Emergent Trees in the Amazonian Rainforest Using Unmanned Aerial System (UAS) at Tiputini, Ecuador"
+        authors:
+          - Ho, H. J.
+          - Jung, M. Y.
+          - Mansfield, L.
+          - Cannon, C.
+          - Kua, C. S.
+          - Rivas-Torres, G.
+          - Chang, A. J.
+          - Jung, J.
+        status: In prep
 
       - title: "Sharper, straighter, stiffer, stronger: Sexually dimorphic bill shape enhances male stabbing performance in the Green Hermit (Phaethornis guy)"
         authors:
@@ -197,6 +240,10 @@ cv:
         summary: "Vol. 00, pp. 1-10"
 
     Presentations:
+      - title: "Exploring the Effects of Disturbance and Climate on Terrestrial Communities Using Network Analysis Across NEON Sites"
+        summary: Poster presentation at the annual meeting of the American Ornithological Society, Amherst, MA.
+        date: 2026-08-04
+
       - title: "Exploring the Effects of Disturbance and Climate on Terrestrial Communities Using Network Analysis Across NEON Sites"
         summary: Poster presentation at the annual EEB Research Symposium, East Lansing, MI.
         date: 2026-05-05
@@ -244,4 +291,4 @@ cv:
 
       - name: Software
         icon: fa-code
-        keywords: "RStudio (ggplot2, tidyverse, glmmTMB, shiny), Python (pandas, PyTorch, scikit-learn), Git and GitHub, QGIS (SAGA GIS, LecoS), 3D model/point cloud software (Metashape, Blender, LAStools)"
+        keywords: "RStudio (ggplot2, tidyverse, glmmTMB, shiny), Python (pandas, PyTorch, scikit-learn), Git and GitHub, Bash and HPC usage, QGIS (SAGA GIS, LecoS), 3D model/point cloud software (Metashape, Blender, LAStools)"
