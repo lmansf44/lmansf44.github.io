@@ -99,10 +99,6 @@ cv:
         start_date: 2026-05
         end_date: 2026-06
         summary: "Supervisor: Dr. Jaime Grace"
-        highlights:
-          - Assisted in a lecture course covering population ecology, community ecology, and global change biology.
-          - Aided students through regular office hours and online communications.
-          - Helped develop class materials, such as exam questions and weekly video assignments.
 
       - company: Michigan State University
         position: "Graduate Student TA, BS 162: Organismal and Population Biology (Spring Semester, 2026)"
@@ -110,10 +106,6 @@ cv:
         start_date: 2026-01
         end_date: 2026-05
         summary: "Supervisors: Dr. Corrine Monks and Dr. Sara Garnett"
-        highlights:
-          - Assisted in a lecture course covering genetics, evolution, and ecology.
-          - Aided student learning by answering questions and providing alternative explanations for key biological concepts.
-          - Provided further student support through help hours and exam review sessions.
 
       - company: Michigan State University
         position: "Graduate Student TA and Instructor of Record, ISB 208L: Applications in Biological Sciences Laboratory (Fall Semester, 2025)"
@@ -121,11 +113,6 @@ cv:
         start_date: 2025-08
         end_date: 2025-12
         summary: "Supervisor: Dr. Saroopa Taylor"
-        highlights:
-          - Taught a lab course designed to introduce scientific concepts to non-STEM students.
-          - Instructed, managed, and graded three lab sections of 30 students each.
-          - Developed weekly PowerPoint lectures covering statistical and scientific concepts.
-          - Supported students through the development and implementation of independent projects.
 
     Volunteer:
       - company: EEB Student Colloquium
@@ -133,33 +120,25 @@ cv:
         location: East Lansing, MI
         start_date: 2026-05
         end_date: "Present"
-        highlights:
-          - Organize the EEB student colloquium, including soliciting participants, organizing speakers, reserving and setting up venues, advertising colloquia, ordering refreshments, and cleaning up.
 
       - company: EEB Research Symposium
         position: Judge
         location: East Lansing, MI
         start_date: 2026-05
         end_date: 2026-05
-        highlights:
-          - Served as a judge for oral presentations at the 2026 Ecology, Evolution and Behavior Research Symposium held at MSU.
 
       - company: University Undergraduate Research and Arts Forum (UURAF) and Mid-Michigan Symposium for Undergraduate Research Experiences (MidSURE)
         position: Poster Judge
         location: East Lansing, MI
         start_date: 2026-04
         end_date: 2026-04
-        highlights:
-          - Served as a judge for biology poster presentations at the 2026 UURAF and MidSURE held at MSU.
 
       - company: Science Olympiad
         position: Test Writer and Proctor
         location: Camas, WA
         start_date: 2021-12
         end_date: 2025-06
-        highlights:
-          - Created tests on subjects such as ecology, ornithology, and forestry for middle and high school Science Olympiad competitions, including state and national level competitions.
-
+        
     Awards:
       - title: John R. Shaver Research Fellowship
         summary: "Award amount: $1,950"
