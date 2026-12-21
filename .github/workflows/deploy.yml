@@ -67,10 +67,10 @@ jobs:
     steps:
       - name: Checkout 🛎️
         uses: actions/checkout@v4
-      - name: Setup Ruby 💎
+      - name: Setup Ruby
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: "3.3.5"
+          ruby-version: '3.3'   # always the latest 3.3.x
           bundler-cache: true
       - name: Setup Python 🐍
         uses: actions/setup-python@v5
