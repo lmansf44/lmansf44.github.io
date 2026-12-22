@@ -3,7 +3,7 @@ layout: page
 title: neon sync
 description: quantifying drivers of ecological synchrony across taxa and trophic levels 
 img: assets/img/project_photos/sync_cover.jpg
-importance: 3
+importance: 4
 category: current
 ---
 
